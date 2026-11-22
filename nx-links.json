@@ -10,11 +10,11 @@
             "atmosphere-1.12.2-master-4e3f37038+hbl-2.4.5+hbmenu-3.6.1.zip": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip"
         },
         "Ascent": {
-            "ascent-advanced_v4.00.0.zip": "https://github.com/exploitz86/Ascent/releases/download/v4.00.0/ascent-advanced_v4.00.0.zip",
-            "ascent-minimal_v4.00.0.zip": "https://github.com/exploitz86/Ascent/releases/download/v4.00.0/ascent-minimal_v4.00.0.zip",
-            "ascent-normal_v4.00.0.zip": "https://github.com/exploitz86/Ascent/releases/download/v4.00.0/ascent-normal_v4.00.0.zip"
+            "ascent-advanced_v4.02.0.zip": "https://github.com/exploitz86/Ascent/releases/download/v4.02.0/ascent-advanced_v4.02.0.zip",
+            "ascent-minimal_v4.02.0.zip": "https://github.com/exploitz86/Ascent/releases/download/v4.02.0/ascent-minimal_v4.02.0.zip",
+            "ascent-normal_v4.02.0.zip": "https://github.com/exploitz86/Ascent/releases/download/v4.02.0/ascent-normal_v4.02.0.zip"
         },
-        "Ascent_Supported_HOS": "23.0.0",
+        "Ascent_Supported_HOS": "23.5.0",
         "Atmosphere_Supported_HOS": "23.5.0"
     },
     "hekate": {
