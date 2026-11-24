@@ -34,7 +34,9 @@ if __name__ == '__main__':
             print(f"Module {module.__module__} returned an empty dict.")
             continue
         output_section = getattr(module, "output_section", module.__module__)
-        if output_section in out and isinstance(out[output_section], dict):
+        if output_section in ("bootloaders", "hekate"):
+            out[output_section] = module.out
+        elif output_section in out and isinstance(out[output_section], dict):
             out[output_section].update(module.out)
         else:
             out[output_section] = module.out
