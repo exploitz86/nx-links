@@ -4,7 +4,7 @@
     },
     "cfws": {
         "Atmosphere": {
-            "atmosphere-1.12.2-master-4e3f37038+hbl-2.4.5+hbmenu-3.6.1.zip": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/atmosphere-1.12.2-master-4e3f37038%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip"
+            "atmosphere-1.12.3-master-48d32d177+hbl-2.4.5+hbmenu-3.6.1.zip": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/atmosphere-1.12.3-master-48d32d177%2Bhbl-2.4.5%2Bhbmenu-3.6.1.zip"
         },
         "Ascent": {
             "ascent-advanced_v4.02.0.zip": "https://github.com/exploitz86/Ascent/releases/download/v4.02.0/ascent-advanced_v4.02.0.zip",
@@ -12,13 +12,13 @@
             "ascent-normal_v4.02.0.zip": "https://github.com/exploitz86/Ascent/releases/download/v4.02.0/ascent-normal_v4.02.0.zip"
         },
         "Ascent_Supported_HOS": "23.5.0",
-        "Atmosphere_Supported_HOS": "23.5.0"
+        "Atmosphere_Supported_HOS": "23.6.0"
     },
     "hekate": {
         "hekate_ctcaer_6.5.5_Nyx_1.9.5.zip": "https://github.com/CTCaer/hekate/releases/download/v6.5.5/hekate_ctcaer_6.5.5_Nyx_1.9.5.zip"
     },
     "payloads": {
-        "fusee.bin": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.2/fusee.bin",
+        "fusee.bin": "https://github.com/Atmosphere-NX/Atmosphere/releases/download/1.12.3/fusee.bin",
         "TegraExplorer.bin": "https://github.com/suchmememanyskill/TegraExplorer/releases/download/4.2.0/TegraExplorer.bin",
         "Lockpick_RCM.bin": "https://github.com/Kofysh/Lockpick_RCM/releases/download/v1.9.21/Lockpick_RCM.bin"
     },
